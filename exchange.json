@@ -1,0 +1,10 @@
+{
+  "main": "order-to-cash-api.raml",
+  "name": "Order to cash API",
+  "groupId": "c3e1bdf8-9621-4688-ad63-44c4d555dc82",
+  "assetId": "order-to-cash-api",
+  "version": "1.0.0",
+  "classifier": "raml",
+  "tags": [],
+  "descriptorVersion": "1.0.0"
+}
